@@ -1,0 +1,201 @@
+customer_id,name,email,age,country,first_purchase_date,last_purchase_date,last_product,num_purchases,purchase_amount,support_tickets,loyalty_score,contract_status,upgrade_cycle_months
+C001,James Carter,james.carter@gmail.com,34,United States,2018-03-12,2023-11-05,iPhone 15 Pro,6,6799.50,2,87,Active,12
+C002,Priya Sharma,priya.sharma@yahoo.com,29,India,2019/06/21,2024-01-10,iphone 15,4,3199.99,0,72,Active,15
+C003,Liu Wei,,45,China,15-Aug-2017,2022-09-30,IPHONE 13 PRO MAX,8,9450.00,5,91,Active,14
+C004,Sophie Müller,sophie.m@web.de,31,Germany,2020-01-15,2023-06-18,iPhone 14 Pro,3,4200.00,1,65,Active,18
+C005,Carlos Herrera,carlos.h@hotmail.com,27,mexico,01/11/2021,2024-02-28,iPhone15 Pro Max,2,2999.99,0,55,Active,20
+C006,Amina Osei,,22,Ghana,2022-05-30,2023-12-01,iPhone 14,2,1800.00,3,48,Active,19
+C007,James Carter,james.carter@gmail.com,34,US,2018-03-12,2023-11-05,iPhone 15 Pro,6,6799.50,2,87,Active,12
+C008,Tom Bradley,tom.b@outlook.com,52,United Kingdom,2016-07-04,2021-08-15,iPhone 12,9,10200.00,8,94,Lapsed,13
+C009,Yuki Tanaka,yuki.t@docomo.ne.jp,38,Japan,2017/11/20,2023-03-22,iPhone 14 Pro Max,7,8100.00,1,89,Active,14
+C010,Rachel Green,rachel.green@email.com,,-999,2019-09-08,2024-03-01,iPhone 15 Plus,3,3450.00,0,61,Active,16
+C011,Ahmed Al-Farsi,ahmed.af@gmail.com,44,UAE,2017-02-28,2022-11-14,iphone 13,7,7600.00,4,83,Active,15
+C012,Emily Watson,,26,Australia,20-Mar-2021,2023-10-05,iPhone 14,3,2700.00,2,59,Active,17
+C013,Marcus Johnson,marcus.j@icloud.com,41,USA,2015-05-17,2023-07-20,iPhone 14 Pro Max,10,12500.00,3,96,Active,11
+C014,Nina Petrov,nina.p@mail.ru,35,Russia,2019-12-03,2022-04-10,iPhone 13 mini,4,3800.00,6,67,Lapsed,22
+C015,Diego Fernandez,diego.f@gmail.com,29,Spain,2020/08/14,2023-09-25,iPhone 14,3,2850.00,1,63,Active,18
+C016,Fatima Hassan,fatima.h@hotmail.com,33,Saudi Arabia,2018-06-11,2023-05-30,iPhone 14 Pro,5,5900.00,2,78,Active,15
+C017,Kevin O'Brien,kevin.ob@eircom.ie,48,Ireland,2016-09-22,2021-12-07,iPhone 13 Pro,8,9100.00,7,88,Lapsed,14
+C018,Mei Chen,mei.chen@qq.com,25,China,2021-03-18,2024-01-22,iPhone 15,2,2100.00,0,52,Active,21
+C019,Robert Kim,robert.kim@naver.com,37,South Korea,2017-08-30,2023-08-14,iPhone 14 Pro,7,8300.00,2,86,Active,13
+C020,Isabella Rossi,isabella.r@libero.it,30,Italy,2020-11-05,2023-12-18,iPhone 15 Pro,3,4100.00,1,68,Active,16
+C021,David Park,,5,United States,2022-01-10,2023-06-15,iPhone 14,2,1900.00,1,45,Active,17
+C022,Olga Ivanova,olga.iv@yandex.ru,28,Russia,2021/05/25,2023-11-30,iPhone 14,3,2600.00,2,57,Active,18
+C023,Hassan Malik,hassan.m@gmail.com,55,Pakistan,2014-10-08,2020-03-05,iPhone 11,11,11800.00,9,92,Lapsed,16
+C024,Anna Kowalski,anna.kow@wp.pl,32,Poland,2019-07-17,2023-04-22,iPhone 14 Pro,4,4500.00,1,71,Active,17
+C025,Chris Evans,chris.e@gmail.com,39,united states,2017-04-23,2023-09-10,iPhone 14 Pro Max,7,8600.00,3,85,Active,12
+C026,Layla Abdullah,layla.ab@gmail.com,24,UAE,2022-02-14,2024-02-10,iPhone 15,2,2050.00,0,50,Active,23
+C027,Takeshi Yamamoto,takeshi.y@gmail.com,46,Japan,2016-11-30,2022-06-15,iPhone 13 Pro Max,9,10700.00,5,91,Lapsed,14
+C028,Grace Okonkwo,grace.ok@yahoo.com,,Nigeria,01-Jun-2020,2023-07-08,iphone 14,3,2400.00,4,53,Active,20
+C029,Pierre Dubois,pierre.d@orange.fr,43,France,2016-05-09,2023-01-28,iPhone 14,8,8900.00,6,87,Active,13
+C030,Sandra Lee,sandra.lee@gmail.com,36,USA,2018-10-20,2024-01-05,iPhone 15 Pro,5,5700.00,1,80,Active,14
+C031,Mohammed Al-Rashid,,50,Kuwait,2015-03-15,2021-07-20,iPhone 12 Pro Max,10,11600.00,7,93,Lapsed,13
+C032,Jenny Walsh,jenny.w@gmail.com,27,Australia,2020-09-12,2023-08-30,iPhone 14 Pro,3,3600.00,0,64,Active,18
+C033,Viktor Smirnov,viktor.s@gmail.com,40,Ukraine,2017-06-28,2022-12-10,IPHONE 13,7,7200.00,5,81,Lapsed,16
+C034,Amira Mansour,amira.m@gmail.com,31,Egypt,2019-11-14,2023-10-25,iPhone 14 Pro,4,4300.00,2,69,Active,17
+C035,Jack Thompson,jack.t@icloud.com,58,United Kingdom,2014-02-08,2023-05-12,iPhone 14 Pro Max,11,13200.00,4,97,Active,11
+C036,Li Na,li.na@163.com,26,China,2021-08-22,2023-12-20,iPhone 15,2,1950.00,1,49,Active,21
+C037,Paulo Salave'a,,33,Brazil,2018-12-05,2023-06-30,iPhone 14,5,4900.00,3,74,Active,15
+C038,Nadia Popescu,nadia.p@gmail.com,29,Romania,2020-04-17,2023-09-15,iPhone 14 Pro,3,3200.00,1,60,Active,19
+C039,William Chen,william.c@gmail.com,150,Canada,2016-02-14,2023-11-28,iPhone 15 Pro,9,10400.00,2,90,Active,13
+C040,Fatou Diallo,fatou.d@gmail.com,23,Senegal,2022-07-03,2024-01-15,iphone 15,1,1100.00,0,38,Active,24
+C041,Oliver Schmidt,oliver.s@gmx.de,44,Germany,2017-01-11,2022-08-20,iPhone 13 Pro,8,8700.00,6,86,Lapsed,14
+C042,Sofia Vasquez,sofia.v@gmail.com,28,Colombia,2020-10-25,2023-11-10,iPhone 14 Pro,3,3400.00,1,62,Active,18
+C043,Harry Wilson,,67,United Kingdom,2015-06-30,2022-02-14,iPhone 13 Pro Max,10,11900.00,8,95,Lapsed,12
+C044,Yuna Kim,yuna.k@naver.com,32,South Korea,2019-03-08,2024-02-05,iPhone 15 Pro,4,4800.00,0,75,Active,15
+C045,Lorenzo Ferrari,lorenzo.f@gmail.com,37,Italy,2018-07-19,2023-10-12,iPhone 14 Pro Max,6,7100.00,3,82,Active,14
+C046,Priya Sharma,priya.sharma@yahoo.com,29,India,2019/06/21,2024-01-10,iphone 15,4,3199.99,0,72,Active,15
+C047,Ama Asante,ama.a@gmail.com,25,Ghana,2021-11-08,2023-08-25,iPhone 14,2,1750.00,2,47,Active,21
+C048,Ivan Petrov,ivan.p@mail.ru,51,Russia,2015-09-14,2021-05-30,iPhone 12 Pro,10,10900.00,10,92,Lapsed,13
+C049,Chloe Martin,chloe.m@gmail.com,22,France,2022-03-20,2024-02-18,iPhone 15,1,1050.00,0,35,Active,25
+C050,Derek Walsh,derek.w@eircom.ie,45,Ireland,2016-12-07,2022-09-28,iPhone 13 Pro Max,9,10200.00,7,90,Lapsed,14
+C051,Beatriz Santos,,36,Brazil,2018-04-22,2023-07-15,iPhone 14 Pro,5,5600.00,2,77,Active,15
+C052,Kai Hoffmann,kai.h@web.de,30,Germany,2020-06-10,2023-12-05,iPhone 15,3,2800.00,0,58,Active,20
+C053,Aya Suzuki,aya.s@au.com,27,Japan,2021-01-25,2023-10-30,iPhone 14 Pro,3,3300.00,1,61,Active,19
+C054,Nathan Brooks,nathan.b@gmail.com,42,usa,2017-03-17,2023-04-08,iPhone 14,7,7800.00,4,84,Active,13
+C055,Mia Thompson,mia.t@outlook.com,,United States,2020-08-05,2023-11-20,iPhone 14 Pro Max,4,4700.00,1,73,Active,16
+C056,Arjun Patel,arjun.p@gmail.com,33,India,2019-05-28,2024-01-25,iPhone 15 Pro,4,4600.00,0,76,Active,16
+C057,Elsa Björk,elsa.b@gmail.com,29,Sweden,2020-02-12,2023-09-05,iphone 14 pro,3,3500.00,1,66,Active,18
+C058,Omar Hassan,omar.h@gmail.com,47,Egypt,2016-08-24,2022-07-12,iPhone 13 Pro,9,9800.00,6,88,Lapsed,15
+C059,Lily Zhang,lily.z@gmail.com,24,China,2022-01-18,2024-02-22,iPhone 15,2,2000.00,0,51,Active,22
+C060,Michael O'Sullivan,michael.os@gmail.com,53,Ireland,2015-04-06,2022-01-10,iPhone 13 Pro Max,10,11300.00,8,93,Lapsed,13
+C061,Valentina Cruz,,28,Argentina,2020-12-15,2023-10-18,iPhone 14 Pro,3,3150.00,2,59,Active,18
+C062,Chen Wei,chen.w@qq.com,39,China,2017-10-10,2023-06-25,iPhone 14 Pro Max,7,8400.00,3,85,Active,13
+C063,Isabelle Lecomte,isabelle.l@orange.fr,35,France,2018-09-03,2023-08-12,iPhone 14 Pro,6,6300.00,2,79,Active,14
+C064,Kwame Mensah,kwame.m@gmail.com,30,Ghana,2020-07-28,2023-12-10,iPhone 14,3,2500.00,3,56,Active,20
+C065,Alexei Volkov,alexei.v@yandex.ru,44,Russia,2016-11-15,2022-05-20,iPhone 13,9,9500.00,7,89,Lapsed,14
+C066,Zara Ahmed,zara.a@gmail.com,26,Pakistan,2021-06-30,2023-11-05,iPhone 14 Pro,2,2900.00,1,54,Active,20
+C067,Lucas Oliveira,lucas.o@gmail.com,31,Brazil,2019-08-22,2023-07-28,iPhone 14,4,4100.00,2,70,Active,17
+C068,Noa Cohen,noa.c@gmail.com,27,Israel,2021-02-10,2024-01-08,iPhone 15 Pro,2,3100.00,0,57,Active,21
+C069,Sarah Mitchell,sarah.m@gmail.com,-5,USA,2018-05-14,2023-09-22,iphone 14 pro max,6,7000.00,3,82,Active,14
+C070,Patrick Nguyen,patrick.n@gmail.com,40,Vietnam,2017-07-06,2023-02-15,iPhone 14,7,7300.00,5,83,Active,14
+C071,Hana Alvi,hana.a@gmail.com,23,Pakistan,2022-04-08,2024-02-28,iphone 15,1,999.00,0,33,Active,25
+C072,Thomas Eriksen,thomas.e@gmail.com,48,Denmark,2016-04-19,2022-03-08,iPhone 13 Pro,9,10000.00,6,90,Lapsed,14
+C073,Lena Bauer,lena.b@gmx.de,34,Germany,2019-02-26,2023-11-15,iPhone 15 Pro,4,4900.00,1,74,Active,15
+C074,James Carter,james.carter@gmail.com,34,United States,2018-03-12,2023-11-05,iPhone 15 Pro,6,$6799.50,2,87,Active,12
+C075,Rhea Kapoor,rhea.k@gmail.com,29,India,2020-03-20,2024-01-30,iPhone 15 Pro Max,3,4400.00,0,67,Active,16
+C076,Stefan Ionescu,stefan.i@gmail.com,41,Romania,2017-09-12,2022-10-25,iPhone 13 Pro,8,8500.00,6,85,Lapsed,14
+C077,Mai Pham,mai.p@gmail.com,25,Vietnam,2021-10-05,2023-09-18,iPhone 14,2,1850.00,1,48,Active,22
+C078,Abdul Qader,abdul.q@gmail.com,55,Bangladesh,2015-01-22,2020-11-10,iPhone 11 Pro,10,10600.00,9,91,Lapsed,16
+C079,Francesca Ricci,francesca.r@gmail.com,33,Italy,2019-04-11,2023-12-28,iPhone 15,4,3800.00,1,69,Active,16
+C080,Jae-Won Oh,jae.oh@naver.com,36,South Korea,2018-08-18,2023-10-05,iPhone 14 Pro Max,6,7500.00,2,81,Active,14
+C081,Mariela Lopez,,24,Mexico,2022-06-12,2024-02-15,iPhone 15,1,1150.00,0,36,Active,24
+C082,Sven Andersen,sven.a@gmail.com,49,Norway,2016-03-25,2022-04-18,iPhone 13 Pro,9,10100.00,7,91,Lapsed,13
+C083,Priyanka Singh,priyanka.s@gmail.com,28,India,2020-11-18,2023-08-22,iPhone 14 Pro,3,3700.00,1,63,Active,18
+C084,Darius Jackson,darius.j@icloud.com,43,USA,2017-02-05,2023-06-10,IPHONE 14 PRO MAX,7,9200.00,3,88,Active,13
+C085,Aiko Watanabe,aiko.w@gmail.com,31,Japan,2019-07-14,2024-01-12,iPhone 15 Pro,4,5200.00,0,77,Active,15
+C086,Emeka Obi,emeka.o@gmail.com,,Nigeria,2021-03-28,2023-11-22,iPhone 14,2,1700.00,2,46,Active,22
+C087,Anya Sharma,anya.s@gmail.com,26,India,2021-09-15,2024-02-08,iPhone 15,2,2200.00,0,52,Active,21
+C088,Victor Hugo,victor.h@gmail.com,50,France,2015-07-30,2022-06-05,iPhone 13 Pro Max,10,11400.00,8,94,Lapsed,13
+C089,Clara Müller,clara.m@web.de,32,Germany,2019-10-22,2023-12-15,iPhone 15 Pro,4,5100.00,1,73,Active,16
+C090,Hiroshi Ito,hiroshi.i@gmail.com,57,Japan,2014-06-10,2023-04-20,iPhone 14 Pro,11,13800.00,5,97,Active,11
+C091,Elena Vasquez,,27,Peru,2021-05-20,2023-10-08,iPhone 14,2,1950.00,2,49,Active,22
+C092,Brendan Murphy,brendan.m@gmail.com,46,Ireland,2016-10-14,2022-08-30,iPhone 13 Pro,9,9700.00,7,89,Lapsed,14
+C093,Xuemei Liang,xuemei.l@163.com,30,China,2020-04-05,2024-01-20,iPhone 15 Pro Max,3,4650.00,0,68,Active,17
+C094,Amir Hossein,amir.h@gmail.com,38,Iran,2018-01-18,2023-07-05,iPhone 14 Pro,6,6600.00,4,80,Active,14
+C095,Tasha Williams,tasha.w@gmail.com,35,USA,2018-11-25,2024-02-12,iPhone 15 Pro,5,6200.00,1,81,Active,14
+C096,Martin Novak,martin.n@gmail.com,42,Czech Republic,2017-05-08,2022-09-15,iPhone 13 Pro,8,8300.00,6,84,Lapsed,15
+C097,Zainab Al-Amin,,29,Nigeria,2021-07-22,2023-09-28,iPhone 14,2,1800.00,3,47,Active,22
+C098,Hyun-Ji Lee,hyun.l@naver.com,34,South Korea,2019-01-30,2024-02-25,iPhone 15 Pro,4,5300.00,0,76,Active,15
+C099,Giulia Bianchi,giulia.b@gmail.com,28,Italy,2020-05-14,2023-11-18,iPhone 14 Pro,3,3600.00,1,64,Active,18
+C100,Felix Zimmermann,felix.z@web.de,52,Germany,2015-08-05,2022-07-22,iPhone 13 Pro Max,10,11100.00,8,93,Lapsed,13
+C101,Nia Thompson,nia.t@gmail.com,23,United Kingdom,2022-09-18,2024-03-01,iPhone 15,1,1200.00,0,37,Active,23
+C102,Ali Hassan,ali.h@gmail.com,47,UAE,2016-07-15,2023-01-05,iPhone 14 Pro Max,9,10300.00,5,91,Active,13
+C103,Luna Park,luna.p@gmail.com,25,South Korea,2021-12-05,2024-01-28,iPhone 15 Pro,2,3050.00,0,56,Active,21
+C104,Eduardo Morales,eduardo.m@gmail.com,40,Mexico,2017-09-28,2023-05-15,iPhone 14,7,6800.00,4,82,Active,14
+C105,Svenja Koch,,31,Germany,2019-06-06,2023-10-20,iPhone 14 Pro Max,4,5000.00,1,72,Active,16
+C106,Tariq Rashid,tariq.r@gmail.com,44,UAE,2017-04-12,2022-12-30,iPhone 13 Pro Max,8,9400.00,6,86,Lapsed,14
+C107,Brigitte Fontaine,brigitte.f@wanadoo.fr,60,France,2014-03-20,2023-03-10,iPhone 14 Pro,11,13500.00,6,96,Active,11
+C108,Dilnoza Yusupova,dilnoza.y@gmail.com,26,Uzbekistan,2021-08-14,2023-12-08,iPhone 14,2,1900.00,1,48,Active,22
+C109,Marcus Johnson,marcus.j@icloud.com,41,USA,2015-05-17,2023-07-20,iPhone 14 Pro Max,10,12500.00,3,96,Active,11
+C110,Samuel Okonkwo,samuel.o@gmail.com,35,Nigeria,2018-12-28,2023-08-18,iPhone 14 Pro,5,5800.00,3,78,Active,15
+C111,Yuki Tanaka,yuki.t@docomo.ne.jp,38,Japan,2017/11/20,2023-03-22,iPhone 14 Pro Max,7,$8100.00,1,89,Active,14
+C112,Chloé Dupont,chloe.d@gmail.com,27,France,2021-04-10,2024-01-16,iPhone 15 Pro,2,3200.00,0,58,Active,21
+C113,Ibrahim Diallo,ibrahim.d@gmail.com,32,Senegal,2020-08-25,2023-11-12,iPhone 14,3,2700.00,2,60,Active,19
+C114,Kimi Räikkönen,kimi.r@gmail.com,48,Finland,2015-11-10,2022-10-05,iPhone 13 Pro,10,10700.00,7,92,Lapsed,13
+C115,Meera Nair,meera.n@gmail.com,30,India,2020-01-28,2024-02-20,iPhone 15 Pro Max,3,4550.00,0,69,Active,17
+C116,George Williams,,55,United States,2014-08-14,2023-09-08,iPhone 15 Pro Max,11,14200.00,4,98,Active,11
+C117,Astrid Johansen,astrid.j@gmail.com,33,Denmark,2019-03-16,2023-12-22,iPhone 15 Pro,4,5100.00,1,73,Active,16
+C118,Bashir Ahmed,bashir.a@gmail.com,41,Somalia,2017-06-01,2022-11-25,iphone 13 pro,8,8200.00,7,84,Lapsed,15
+C119,Céline Laurent,celine.l@orange.fr,29,France,2020-07-20,2023-10-28,iPhone 14 Pro,3,3800.00,1,65,Active,18
+C120,Wan Jun,wan.j@qq.com,36,China,2018-05-25,2023-06-18,iPhone 14 Pro Max,6,7600.00,3,81,Active,14
+C121,Amani Kiplangat,amani.k@gmail.com,,Kenya,2021-10-18,2024-01-05,iPhone 15,2,2050.00,1,50,Active,22
+C122,Rajesh Verma,rajesh.v@gmail.com,49,India,2015-12-15,2022-08-12,iPhone 13 Pro Max,10,11200.00,8,93,Lapsed,13
+C123,Ewa Nowak,ewa.n@gmail.com,31,Poland,2019-09-08,2023-11-28,iPhone 14 Pro,4,4700.00,1,71,Active,16
+C124,David Park,david.p@gmail.com,37,South Korea,2018-02-14,2023-08-05,iPhone 14 Pro Max,6,7400.00,2,82,Active,14
+C125,Tamara Kovac,tamara.k@gmail.com,26,Croatia,2021-07-05,2023-12-15,iPhone 14 Pro,2,3000.00,1,55,Active,21
+C126,Olumide Adeyemi,olumide.a@gmail.com,38,Nigeria,2018-03-30,2023-05-22,IPHONE 14,6,5900.00,4,79,Active,15
+C127,Fiona MacLeod,fiona.m@gmail.com,44,Scotland,2016-10-28,2022-04-14,iPhone 13 Pro Max,9,9900.00,7,90,Lapsed,14
+C128,Dong-hyun Kwon,dong.k@naver.com,28,South Korea,2021-03-12,2024-02-10,iPhone 15 Pro,2,3400.00,0,59,Active,21
+C129,Tomas Horak,tomas.h@gmail.com,45,Czech Republic,2016-06-20,2022-07-08,iPhone 13 Pro,9,9600.00,6,88,Lapsed,14
+C130,Leilani Santos,leilani.s@gmail.com,22,Philippines,2022-08-14,2024-03-02,iphone 15,1,1050.00,0,34,Active,25
+C131,Andrei Marin,,39,Romania,2017-11-22,2023-02-18,iPhone 13 Pro Max,7,8800.00,5,83,Lapsed,16
+C132,Riya Desai,riya.d@gmail.com,27,India,2021-02-28,2024-01-18,iPhone 15 Pro,2,3250.00,0,57,Active,21
+C133,Ethan Taylor,ethan.t@icloud.com,46,United States,2016-01-10,2023-10-14,iPhone 15 Pro Max,9,11600.00,3,94,Active,12
+C134,Fumiko Nakamura,fumiko.n@gmail.com,53,Japan,2015-03-08,2022-09-20,iPhone 13 Pro Max,10,11500.00,8,93,Lapsed,13
+C135,Yasmin El-Amin,yasmin.e@gmail.com,30,Morocco,2020-05-30,2023-11-08,iPhone 14 Pro,3,3900.00,2,66,Active,18
+C136,Piotr Kowalczyk,piotr.k@gmail.com,42,Poland,2017-07-24,2022-11-12,iPhone 13 Pro,8,8600.00,6,85,Lapsed,15
+C137,Lucía Moreno,lucia.m@gmail.com,25,Spain,2021-11-28,2024-02-05,iPhone 15,2,2150.00,0,51,Active,22
+C138,Khalid Al-Mansouri,khalid.m@gmail.com,,UAE,2015-05-04,2023-04-28,iPhone 14 Pro Max,10,12000.00,5,95,Active,12
+C139,Bintou Coulibaly,bintou.c@gmail.com,28,Mali,2021-09-22,2023-12-28,iPhone 14,2,1800.00,2,48,Active,22
+C140,Romain Lefevre,romain.l@gmail.com,36,France,2018-06-15,2023-09-05,iPhone 14 Pro Max,6,7000.00,3,80,Active,14
+C141,Ji-Young Shin,ji.shin@naver.com,32,South Korea,2019-04-20,2024-02-28,iPhone 15 Pro Max,4,5800.00,0,74,Active,15
+C142,Chioma Nwosu,,27,Nigeria,2021-08-08,2023-10-15,iphone 14,2,1750.00,3,46,Active,22
+C143,Henrik Larsson,henrik.l@gmail.com,51,Sweden,2015-10-12,2022-06-28,iPhone 13 Pro Max,10,10800.00,8,92,Lapsed,13
+C144,Maha Al-Zahrani,maha.z@gmail.com,29,Saudi Arabia,2020-09-05,2024-01-22,iPhone 15 Pro,3,4350.00,0,67,Active,17
+C145,Bogdan Ionescu,bogdan.i@gmail.com,44,Romania,2016-08-10,2022-08-05,iPhone 13 Pro,9,9300.00,7,87,Lapsed,14
+C146,Ren Yamashita,ren.y@gmail.com,24,Japan,2022-05-15,2024-03-05,iPhone 15 Pro,1,1399.00,0,40,Active,24
+C147,Sofia Andersson,sofia.a@gmail.com,35,Sweden,2018-09-28,2023-08-10,iPhone 14 Pro,5,5500.00,2,77,Active,15
+C148,Nnamdi Eze,nnamdi.e@gmail.com,,Nigeria,2021-06-18,2023-11-05,iPhone 14,2,1900.00,2,49,Active,22
+C149,Camille Bernard,camille.b@gmail.com,31,France,2019-10-14,2024-01-10,iPhone 15 Pro Max,4,5700.00,1,72,Active,15
+C150,Benjamin Harris,benjamin.h@icloud.com,40,United States,2017-08-22,2023-12-05,iPhone 15 Pro,7,8900.00,2,87,Active,13
+C151,Nour Khalil,nour.k@gmail.com,26,Lebanon,2021-04-25,2023-10-20,iPhone 14 Pro,2,2950.00,1,54,Active,21
+C152,Kirra Anderson,,22,Australia,2022-10-08,2024-02-25,iphone 15,1,1100.00,0,36,Active,24
+C153,Jakub Novotny,jakub.n@gmail.com,38,Czech Republic,2018-02-18,2023-07-12,iPhone 14 Pro Max,6,7200.00,3,80,Active,14
+C154,Adaeze Okafor,adaeze.o@gmail.com,33,Nigeria,2019-12-20,2023-09-18,iPhone 14,4,3500.00,3,65,Active,18
+C155,Matteo Conti,matteo.c@gmail.com,45,Italy,2016-05-22,2022-11-08,iPhone 13 Pro Max,9,9700.00,7,89,Lapsed,14
+C156,Neha Gupta,neha.g@gmail.com,28,India,2021-01-15,2024-02-12,iPhone 15 Pro,2,3350.00,0,60,Active,21
+C157,Tomáš Procházka,tomas.p@gmail.com,,Czech Republic,2020-03-08,2023-11-25,iPhone 14 Pro,3,3600.00,2,63,Active,18
+C158,Nneka Williams,nneka.w@gmail.com,30,Nigeria,2020-06-22,2024-01-08,iPhone 15 Pro Max,3,4500.00,1,68,Active,17
+C159,Patrice Moreau,patrice.m@gmail.com,57,France,2014-04-15,2023-06-22,iPhone 14 Pro Max,11,14000.00,5,97,Active,11
+C160,Ibrahim Al-Qasim,ibrahim.q@gmail.com,43,UAE,2017-03-05,2023-03-18,iPhone 14 Pro,8,9100.00,4,88,Active,13
+C161,Zoe Campbell,zoe.c@gmail.com,27,Australia,2021-05-12,2024-02-18,iPhone 15,2,2300.00,0,53,Active,21
+C162,Mattias Berg,mattias.b@gmail.com,40,Sweden,2017-07-18,2023-05-28,iPhone 14 Pro,7,7800.00,4,83,Active,14
+C163,Lena Novak,lena.n@gmail.com,34,Slovakia,2019-01-25,2023-12-10,iPhone 15 Pro,4,5000.00,1,71,Active,16
+C164,Jomo Kariuki,jomo.k@gmail.com,,Kenya,2021-11-05,2024-01-25,iPhone 15,2,2100.00,1,50,Active,22
+C165,Ingrid Lindqvist,,47,Sweden,2016-09-08,2022-05-15,iPhone 13 Pro Max,9,10200.00,7,91,Lapsed,14
+C166,Tariq Al-Farouq,tariq.f@gmail.com,36,Jordan,2018-08-05,2023-08-28,iPhone 14 Pro Max,6,7300.00,3,81,Active,14
+C167,Ming Zhao,ming.z@qq.com,29,China,2020-10-15,2024-02-05,iPhone 15 Pro,3,4200.00,0,66,Active,17
+C168,Pritha Bose,pritha.b@gmail.com,31,India,2019-08-10,2024-01-15,iPhone 15 Pro Max,4,5600.00,0,74,Active,15
+C169,Kristoff Van Der Berg,kristoff.v@gmail.com,48,Netherlands,2016-04-28,2022-10-18,iPhone 13 Pro,9,9800.00,6,89,Lapsed,14
+C170,Adelle Nkosi,adelle.n@gmail.com,25,South Africa,2021-12-20,2024-02-28,iPhone 15,2,2050.00,0,51,Active,22
+C171,Tadashi Mori,,42,Japan,2017-05-14,2023-01-08,iPhone 14,7,7100.00,5,82,Active,15
+C172,Rachel Kim,rachel.k@gmail.com,30,United States,2020-02-08,2024-01-05,iPhone 15 Pro Max,3,4800.00,0,69,Active,17
+C173,Thomas Bergmann,thomas.b@gmail.com,53,Germany,2015-06-18,2022-08-25,iPhone 13 Pro Max,10,10900.00,8,92,Lapsed,13
+C174,Aisha Traore,aisha.t@gmail.com,24,Ivory Coast,2022-07-25,2024-03-08,iphone 15,1,1100.00,0,35,Active,25
+C175,Nils Gustafsson,nils.g@gmail.com,38,Sweden,2018-01-12,2023-07-05,iPhone 14 Pro,6,6900.00,3,80,Active,14
+C176,Luisa Fernandez,,29,Colombia,2020-11-28,2023-11-15,iPhone 14 Pro Max,3,4000.00,2,63,Active,18
+C177,Park Joon-Ho,park.jh@naver.com,35,South Korea,2018-10-10,2024-02-15,iPhone 15 Pro,5,6500.00,1,78,Active,14
+C178,Chiamaka Obi,chiamaka.o@gmail.com,27,Nigeria,2021-05-08,2023-10-25,iPhone 14,2,1850.00,2,48,Active,22
+C179,Stavros Papadopoulos,stavros.p@gmail.com,45,Greece,2016-07-22,2022-09-12,iPhone 13 Pro,9,9500.00,7,88,Lapsed,14
+C180,Yue Wang,yue.w@163.com,32,China,2019-05-18,2024-01-28,iPhone 15 Pro Max,4,5900.00,0,73,Active,16
+C181,Maya Goldstein,maya.g@gmail.com,,Israel,2021-09-15,2024-02-22,iPhone 15 Pro,2,3500.00,0,60,Active,20
+C182,Kwabena Acheampong,kwabena.a@gmail.com,43,Ghana,2017-04-05,2023-04-15,iPhone 14,8,7700.00,5,84,Active,13
+C183,Ida Christensen,ida.c@gmail.com,28,Denmark,2021-02-22,2024-01-12,iPhone 15 Pro,2,3300.00,0,57,Active,21
+C184,Rosário Gomes,rosario.g@gmail.com,50,Portugal,2015-12-08,2022-12-20,iPhone 13 Pro Max,10,11000.00,8,93,Lapsed,13
+C185,Javier Ruiz,javier.r@gmail.com,37,Spain,2018-07-14,2023-10-08,iPhone 14 Pro Max,6,7200.00,3,80,Active,14
+C186,Adaora Eze,,26,Nigeria,2022-03-18,2024-02-08,iPhone 15,1,1200.00,0,38,Active,24
+C187,Hamid Karimi,hamid.k@gmail.com,41,Iran,2017-08-28,2022-12-05,iPhone 13 Pro,8,8400.00,6,84,Lapsed,15
+C188,Solange Dube,solange.d@gmail.com,29,Zimbabwe,2020-12-10,2023-11-28,iPhone 14 Pro,3,3700.00,1,64,Active,18
+C189,Wojciech Kowalski,wojciech.k@gmail.com,46,Poland,2016-02-22,2022-08-15,iPhone 13 Pro Max,9,9800.00,7,89,Lapsed,14
+C190,Sun Li,sun.li@qq.com,33,China,2019-06-28,2024-02-18,iPhone 15 Pro Max,4,6000.00,0,72,Active,16
+C191,Blessing Adichie,blessing.a@gmail.com,24,Nigeria,2022-09-05,2024-03-10,iPhone 15,1,1150.00,0,36,Active,24
+C192,Mihail Popescu,mihail.p@gmail.com,,Romania,2018-04-18,2023-07-22,iPhone 14 Pro,6,6700.00,4,79,Active,14
+C193,Tomoko Abe,tomoko.a@gmail.com,39,Japan,2017-10-24,2023-05-10,iPhone 14 Pro Max,7,8700.00,3,85,Active,13
+C194,Sorcha Ni Dhomhnaill,sorcha.n@gmail.com,31,Ireland,2019-11-08,2023-12-18,iPhone 15 Pro,4,5300.00,1,73,Active,16
+C195,Amara Diallo,amara.d@gmail.com,26,Guinea,2021-07-12,2024-01-28,iPhone 14 Pro,2,2800.00,1,53,Active,21
+C196,Jan Malik,jan.m@gmail.com,47,Czech Republic,2016-03-14,2022-06-10,iPhone 13 Pro,9,9400.00,7,88,Lapsed,14
+C197,Keiko Yamada,keiko.y@gmail.com,35,Japan,2018-11-20,2024-02-05,iPhone 15 Pro,5,6800.00,1,79,Active,14
+C198,Obi Nwosu,obi.n@gmail.com,,Nigeria,2020-10-08,2023-09-12,iPhone 14 Pro,3,3100.00,3,58,Active,19
+C199,Emre Demir,emre.d@gmail.com,38,Turkey,2018-04-28,2023-11-08,iPhone 14 Pro Max,6,7500.00,3,82,Active,14
+C200,George Williams,g.williams@icloud.com,55,United States,2014-08-14,2023-09-08,iPhone 15 Pro Max,11,14200.00,4,98,Active,11

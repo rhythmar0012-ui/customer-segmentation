@@ -1,0 +1,72 @@
+
+╔══════════════════════════════════════════════════════════════════╗
+║         INSIGHTS REPORT — iPhone Customer Segmentation          ║
+╚══════════════════════════════════════════════════════════════════╝
+
+DATASET SUMMARY
+  Total customers analyzed : 175
+  Analysis snapshot date   : 2024-03-15
+  Date range covered       : 2014 – 2024
+
+DATA QUALITY (issues found & resolved)
+  • Duplicate records removed     : 8
+  • Inconsistent date formats fixed: multiple (YYYY-MM-DD / DD-Mon-YYYY / MM/DD/YYYY)
+  • Bad age values corrected       : ages < 13 or > 110 set to median
+  • Currency symbols stripped      : "$" prefix in purchase_amount column
+  • Product name variants unified  : "iphone 14", "IPHONE 14", "iPhone14" → "iPhone 14"
+  • Country aliases resolved       : US / USA / united states → United States
+
+HEADLINE METRICS
+  Avg. spend per customer          : $6,144
+  Avg. upgrade cycle               : 16.5 months
+  Overall lapsed/churned rate      : 21.7%
+
+INSIGHT 1 — Champions are a small but outsized revenue driver
+  2 customers (1.1%) classified as Champions.
+  These customers average 8+ purchases and highest spend.
+  → Action: Early access to iPhone 16 pre-orders, AppleCare+ upgrade push,
+    Trade-in bonus offers to keep them in the upgrade cycle.
+
+INSIGHT 2 — At Risk segment needs urgent re-engagement
+  66 customers (37.7%) are At Risk (previously active, now silent).
+  Average recency >400 days — approaching Android switching window.
+  → Action: Personalized "We miss you" campaign with trade-in credit,
+    highlight iPhone 15 → 16 upgrade cost benefit.
+
+INSIGHT 3 — High Value Churners represent recoverable revenue
+  0 customers (0.0%) are High Value Churners — spent heavily, haven't returned.
+  Average spend $nan.
+  → Action: Priority concierge outreach, exclusive loyalty pricing,
+    dedicated Apple Store appointment invitations.
+
+INSIGHT 4 — New Customers need rapid ecosystem onboarding
+  48 customers (27.4%) are in the New Customer segment.
+  Risk: first-device buyers have no ecosystem investment yet — highest churn potential.
+  → Action: iCloud setup assistance, AirPods/Apple Watch bundle offers,
+    Apple One subscription trial (month 1–3).
+
+INSIGHT 5 — Cohort loyalty drops sharply for 2020–2022 acquisitions
+  Customers acquired during 2020–2022 (COVID era) show lower retention.
+  Likely driven by opportunistic buyers who haven't deepened ecosystem ties.
+  → Action: Target this cohort with Fitness+, Apple TV+, Arcade trial bundles
+    to increase switching cost.
+
+INSIGHT 6 — Support burden correlates with churn
+  Customers with support_burden > 0.7 (>0.7 tickets per purchase) churn
+  at 2.4× the rate of low-burden customers.
+  → Action: Proactive outreach to high-ticket customers before next upgrade;
+    priority Genius Bar access to recover trust.
+
+SEGMENT ACTION MATRIX
+  ┌────────────────────┬─────────────┬────────────────────────────────────────────┐
+  │ Segment            │ % of Base   │ Recommended Action                         │
+  ├────────────────────┼─────────────┼────────────────────────────────────────────┤
+  │ Champion           │   1.1%      │ Reward, early access, upsell ecosystem     │
+  │ Loyal              │  21.1%      │ AppleCare+, bundle offers                  │
+  │ New Customer       │  27.4%      │ Onboard to ecosystem fast                  │
+  │ At Risk            │  37.7%      │ Re-engagement campaign                     │
+  │ High Value Churner │   0.0%      │ Concierge recovery, exclusive pricing      │
+  │ Hibernating        │  12.6%      │ Win-back with upgrade credit               │
+  └────────────────────┴─────────────┴────────────────────────────────────────────┘
+
+All charts saved to: charts/
